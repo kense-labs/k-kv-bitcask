@@ -1,4 +1,4 @@
-namespace core;
+namespace kv_bitcask_core;
 
 import std;
 

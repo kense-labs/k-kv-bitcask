@@ -1,7 +1,7 @@
 namespace kv_bitcask;
 
 import std;
-import .internal.core;
+import .internal.kv_bitcask_core;
 
 struct Bitcask {
     cap:        i64      = 16,
@@ -44,6 +44,6 @@ fn append_value(store: Bitcask&, key: i64, val: i64, tombstone: bool) -> AppendR
 fn lookup_live(store: Bitcask&, key: i64) -> i64 {
     if key <= 0 || key >= 16 { return -1; }
     let off = store.keydir_off[key];
-    if off < 0 || !core::is_live(off, store.log_tomb[off]) { return -1; }
+    if off < 0 || !kv_bitcask_core::is_live(off, store.log_tomb[off]) { return -1; }
     return store.log_val[off];
 }
