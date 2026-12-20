@@ -1,6 +1,6 @@
 # k-kv-bitcask
 
-K0629 · 追加存储 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0629 · 追加存储 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Bitcask 追加日志与内存 Keydir 索引，新写入与墓碑删除追加至日志尾部并更新最新偏移，拒绝超容量或非法键。
 
@@ -11,7 +11,7 @@ Bitcask 追加日志与内存 Keydir 索引，新写入与墓碑删除追加至�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import kv_bitcask;`：
 
 ```sh
-k add kense-labs/k-kv-bitcask --version "^0.1.0"
+k add kense-labs/k-kv-bitcask --version "^0.1.1"
 k lock
 k audit
 ```
